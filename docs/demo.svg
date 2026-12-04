@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="904" viewBox="0 0 1000 904" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="13">
+<rect width="1000" height="904" rx="10" fill="#0f1420"/><rect width="1000" height="32" rx="10" fill="#1b2335"/><rect y="20" width="1000" height="12" fill="#1b2335"/>
+<circle cx="20" cy="16" r="6" fill="#ff5f56"/><circle cx="40" cy="16" r="6" fill="#ffbd2e"/><circle cx="60" cy="16" r="6" fill="#27c93f"/>
+<text x="500" y="21" fill="#8b95a8" text-anchor="middle">root@kali: ~/vulnwatch  -  VulnWatch live</text>
+<text x="18" y="44" xml:space="preserve"><tspan fill="#6ee7a8">root@kali:~/vulnwatch# </tspan><tspan fill="#e6edf7">./vulnwatch -a -f examples/sample.log -o sample-report.pdf -o sample-report.xml -o sample-report.txt</tspan></text>
+<text x="18" y="63" xml:space="preserve" fill="#7fb4ff">[vw] VulnWatch 1.0 started - 21 signatures loaded. Ctrl+C to stop.</text>
+<text x="18" y="82" xml:space="preserve" fill="#7fb4ff">[vw] watching file: sample.log</text>
+<text x="18" y="101" xml:space="preserve" fill="#7fb4ff">[vw] exporting to : sample-report.txt</text>
+<text x="18" y="120" xml:space="preserve" fill="#7fb4ff">[vw] exporting to : sample-report.xml</text>
+<text x="18" y="139" xml:space="preserve" fill="#7fb4ff">[vw] exporting to : sample-report.pdf</text>
+<text x="18" y="158" xml:space="preserve"><tspan fill="#5d6882">vw+-[ </tspan><tspan fill="#ff5f6d" font-weight="bold">#1 CRITICAL  CVSS 9.8</tspan><tspan fill="#5d6882"> ]- </tspan><tspan fill="#e6edf7">CVE-2011-2523 - 2026-12-04 12:13:18</tspan></text>
+<text x="18" y="177" xml:space="preserve"><tspan fill="#5d6882">vw| </tspan><tspan fill="#c792ea">Title       : </tspan><tspan fill="#e6edf7">vsftpd 2.3.4 backdoor command execution</tspan></text>
+<text x="18" y="196" xml:space="preserve"><tspan fill="#5d6882">vw| </tspan><tspan fill="#c792ea">Detected by : </tspan><tspan fill="#e6edf7">signature</tspan></text>
+<text x="18" y="215" xml:space="preserve"><tspan fill="#5d6882">vw| </tspan><tspan fill="#c792ea">Source      : </tspan><tspan fill="#e6edf7">sample.log</tspan></text>
+<text x="18" y="234" xml:space="preserve"><tspan fill="#5d6882">vw| </tspan><tspan fill="#c792ea">Matched line: </tspan><tspan fill="#e6edf7">21/tcp open ftp vsftpd 2.3.4</tspan></text>
+<text x="18" y="253" xml:space="preserve"><tspan fill="#5d6882">vw| </tspan><tspan fill="#c792ea">Details     : </tspan><tspan fill="#e6edf7">A trojaned vsftpd 2.3.4 source tarball (July 2011) opens a command shell on</tspan></text>
+<text x="18" y="272" xml:space="preserve" fill="#aab4c6">vw|               TCP/6200 when a username ending in &quot;:)&quot; is sent.</text>
+<text x="18" y="291" xml:space="preserve"><tspan fill="#5d6882">vw| </tspan><tspan fill="#c792ea">NVD         : </tspan><tspan fill="#7fb4ff">https://nvd.nist.gov/vuln/detail/CVE-2011-2523</tspan></text>
+<text x="18" y="310" xml:space="preserve"><tspan fill="#5d6882">vw| </tspan><tspan fill="#c792ea">CVE.org     : </tspan><tspan fill="#7fb4ff">https://www.cve.org/CVERecord?id=CVE-2011-2523</tspan></text>
+<text x="18" y="329" xml:space="preserve"><tspan fill="#5d6882">vw| </tspan><tspan fill="#c792ea">ExploitDB   : </tspan><tspan fill="#7fb4ff">https://www.exploit-db.com/exploits/49757 (EDB-ID 49757)</tspan></text>
+<text x="18" y="348" xml:space="preserve"><tspan fill="#5d6882">vw| </tspan><tspan fill="#c792ea">EDB search  : </tspan><tspan fill="#7fb4ff">https://www.exploit-db.com/search?cve=2011-2523</tspan></text>
+<text x="18" y="367" xml:space="preserve"><tspan fill="#5d6882">vw| </tspan><tspan fill="#c792ea">Remediation : </tspan><tspan fill="#6ee7a8">Remove this build. Install vsftpd from your distribution&#x27;s signed packages,</tspan></text>
+<text x="18" y="386" xml:space="preserve" fill="#aab4c6">vw|               verify checksums/signatures of anything built from source, and firewall FTP if</text>
+<text x="18" y="405" xml:space="preserve" fill="#aab4c6">vw|               it is not needed.</text>
+<text x="18" y="424" xml:space="preserve" fill="#5d6882">vw+---</text>
+<text x="18" y="462" xml:space="preserve"><tspan fill="#5d6882">vw+-[ </tspan><tspan fill="#ff5f6d" font-weight="bold">#5 CRITICAL  CVSS 9.8</tspan><tspan fill="#5d6882"> ]- </tspan><tspan fill="#e6edf7">CVE-2020-1938 - 2026-12-04 12:13:18</tspan></text>
+<text x="18" y="481" xml:space="preserve"><tspan fill="#5d6882">vw| </tspan><tspan fill="#c792ea">Title       : </tspan><tspan fill="#e6edf7">Apache Tomcat Ghostcat AJP file read / inclusion</tspan></text>
+<text x="18" y="500" xml:space="preserve"><tspan fill="#5d6882">vw| </tspan><tspan fill="#c792ea">Detected by : </tspan><tspan fill="#e6edf7">signature</tspan></text>
+<text x="18" y="519" xml:space="preserve"><tspan fill="#5d6882">vw| </tspan><tspan fill="#c792ea">Source      : </tspan><tspan fill="#e6edf7">sample.log</tspan></text>
+<text x="18" y="538" xml:space="preserve"><tspan fill="#5d6882">vw| </tspan><tspan fill="#c792ea">Matched line: </tspan><tspan fill="#e6edf7">8080/tcp open http Apache Tomcat 9.0.30</tspan></text>
+<text x="18" y="557" xml:space="preserve"><tspan fill="#5d6882">vw| </tspan><tspan fill="#c792ea">Details     : </tspan><tspan fill="#e6edf7">The AJP connector (TCP/8009) trusts request attributes, allowing arbitrary</tspan></text>
+<text x="18" y="576" xml:space="preserve" fill="#aab4c6">vw|               file read from the webapp tree and RCE if file upload is possible.</text>
+<text x="18" y="595" xml:space="preserve"><tspan fill="#5d6882">vw| </tspan><tspan fill="#c792ea">NVD         : </tspan><tspan fill="#7fb4ff">https://nvd.nist.gov/vuln/detail/CVE-2020-1938</tspan></text>
+<text x="18" y="614" xml:space="preserve"><tspan fill="#5d6882">vw| </tspan><tspan fill="#c792ea">CVE.org     : </tspan><tspan fill="#7fb4ff">https://www.cve.org/CVERecord?id=CVE-2020-1938</tspan></text>
+<text x="18" y="633" xml:space="preserve"><tspan fill="#5d6882">vw| </tspan><tspan fill="#c792ea">ExploitDB   : </tspan><tspan fill="#7fb4ff">https://www.exploit-db.com/exploits/48143 (EDB-ID 48143)</tspan></text>
+<text x="18" y="652" xml:space="preserve"><tspan fill="#5d6882">vw| </tspan><tspan fill="#c792ea">EDB search  : </tspan><tspan fill="#7fb4ff">https://www.exploit-db.com/search?cve=2020-1938</tspan></text>
+<text x="18" y="671" xml:space="preserve"><tspan fill="#5d6882">vw| </tspan><tspan fill="#c792ea">Remediation : </tspan><tspan fill="#6ee7a8">Upgrade to Tomcat 9.0.31+ / 8.5.51+ / 7.0.100+. Disable the AJP connector or</tspan></text>
+<text x="18" y="690" xml:space="preserve" fill="#aab4c6">vw|               bind it to localhost and set a &#x27;secret&#x27;.</text>
+<text x="18" y="709" xml:space="preserve" fill="#5d6882">vw+---</text>
+<text x="18" y="747" xml:space="preserve"><tspan fill="#5d6882">vw+-[ </tspan><tspan fill="#ff9f43" font-weight="bold">#3 HIGH  CVSS 7.5</tspan><tspan fill="#5d6882"> ]- </tspan><tspan fill="#e6edf7">CVE-2021-41773 - 2026-12-04 12:13:18</tspan></text>
+<text x="18" y="766" xml:space="preserve" fill="#5d6882">vw|   ... (details, links, remediation)</text>
+<text x="18" y="785" xml:space="preserve"><tspan fill="#5d6882">vw+-[ </tspan><tspan fill="#ff9f43" font-weight="bold">#9 HIGH  CVSS 7.5</tspan><tspan fill="#5d6882"> ]- </tspan><tspan fill="#e6edf7">CVE-2014-0160 - 2026-12-04 12:13:18</tspan></text>
+<text x="18" y="804" xml:space="preserve" fill="#5d6882">vw|   ... (details, links, remediation)</text>
+<text x="18" y="823" xml:space="preserve"><tspan fill="#5d6882">vw+-[ </tspan><tspan fill="#ff5f6d" font-weight="bold">#10 CRITICAL  CVSS 10.0</tspan><tspan fill="#5d6882"> ]- </tspan><tspan fill="#e6edf7">CVE-2021-44228 - 2026-12-04 12:13:18</tspan></text>
+<text x="18" y="842" xml:space="preserve" fill="#5d6882">vw|   ... (details, links, remediation)</text>
+<text x="18" y="861" xml:space="preserve" fill="#7fb4ff">[vw] stopped. 10 finding(s): 3 critical, 4 high, 1 medium, 0 low, 2 unrated.</text>
+</svg>
