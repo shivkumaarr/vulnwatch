@@ -1,0 +1,3 @@
+# VulnWatch custom signature file  (use with: vulnwatch -D examples/vulndb.sample.txt)
+# product;alt|vmin|vmax|pattern|CVE-ID|cvss|title|edb-id|description|remediation
+nginx|1.3.9|1.4.0||CVE-2013-2028|9.8|nginx chunked transfer stack buffer overflow|0|Stack-based buffer overflow in the chunked transfer-encoding parser of nginx 1.3.9 - 1.4.0 allows remote code execution.|Upgrade nginx to 1.4.1 or later.
