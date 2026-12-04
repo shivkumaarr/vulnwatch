@@ -1,0 +1,5 @@
+vulnwatch
+*.o
+*.tmp
+/report.*
+/termlogs/
